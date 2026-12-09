@@ -13,7 +13,7 @@ In my biology classes, I often find myself wondering how the software we use was
 ## Projects here
 
 - **[BLAST Filter](https://github.com/kimiyokoyama/blast-filter)** — A Python project that connects several steps of sequence analysis: searching NCBI BLAST, filtering matches, retrieving matching sequence regions, and aligning them with MUSCLE. I’m currently extending it to support phylogenetic analysis.
-- **Hadoop Library Search Engine** — A distributed inverted index and search system built with MapReduce.
+- **[Big Data Analytics](https://github.com/kimiyokoyama/CPSC-4330-Big-Data-Analytics)** — Java and Hadoop coursework exploring distributed text processing, including a book-keyword indexing project and a MapReduce program for calculating average word lengths.
 
 Some of my collaborative work lives in private repositories, so this profile shows a selection of my projects.
 
